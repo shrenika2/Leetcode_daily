@@ -1,29 +1,24 @@
 class Solution {
 public:
+    map<int , int> freq(vector<int> &nums){
+        map<int , int> cnt ;
+        for (auto it : nums){
+            cnt[it]++;
+        }
+        return cnt ;
+    }
     vector<int> topKFrequent(vector<int>& nums, int k) {
-        int n = nums.size();
-        unordered_map<int , int> freq ;
-
-        for (auto c : nums){
-            freq[c]++;
+        map<int , int> f = freq(nums);
+        vector<pair <int , int>> temp ;
+        vector<int> ans ;
+        for (auto it : f){
+            temp.push_back({it.second , it.first});
         }
+        sort(temp.rbegin() , temp.rend());
 
-        vector<vector<int>> buc(n+1);
-
-
-        for (auto& [num , fre] : freq){
-            buc[fre].push_back(num);
+        for (int i = 0 ; i < k ; i++){
+            ans.push_back(temp[i].second);
         }
-        vector<int> res ;
-        for (int i = n ; i >= 1 && res.size()<k ; i--){
-            for (int c : buc[i]){
-                res.push_back(c);
-
-                if(res.size()==k){
-                    break;
-                }
-            }
-        }
-        return res;
+        return ans;
     }
 };
