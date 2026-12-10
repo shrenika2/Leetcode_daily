@@ -488,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/shrenika2/Leetcode_daily/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/shrenika2/Leetcode_daily/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/shrenika2/Leetcode_daily/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/shrenika2/Leetcode_daily/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/shrenika2/Leetcode_daily/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/shrenika2/Leetcode_daily/tree/master/0525-contiguous-array) |
@@ -564,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/shrenika2/Leetcode_daily/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/shrenika2/Leetcode_daily/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/shrenika2/Leetcode_daily/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/shrenika2/Leetcode_daily/tree/master/0387-first-unique-character-in-a-string) |
 | [1267-count-servers-that-communicate](https://github.com/shrenika2/Leetcode_daily/tree/master/1267-count-servers-that-communicate) |
 | [3312-sorted-gcd-pair-queries](https://github.com/shrenika2/Leetcode_daily/tree/master/3312-sorted-gcd-pair-queries) |
@@ -757,6 +759,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/shrenika2/Leetcode_daily/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/shrenika2/Leetcode_daily/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/shrenika2/Leetcode_daily/tree/master/0301-remove-invalid-parentheses) |
+| [0383-ransom-note](https://github.com/shrenika2/Leetcode_daily/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/shrenika2/Leetcode_daily/tree/master/0387-first-unique-character-in-a-string) |
 | [0399-evaluate-division](https://github.com/shrenika2/Leetcode_daily/tree/master/0399-evaluate-division) |
 | [0424-longest-repeating-character-replacement](https://github.com/shrenika2/Leetcode_daily/tree/master/0424-longest-repeating-character-replacement) |
