@@ -1,19 +1,18 @@
 class Solution {
 public:
-    void gen(int idx , vector<int>&ds , vector<int>& nums , vector<vector<int>>&ans){
-        if(idx == nums.size()){
-            ans.push_back(ds);
-            return ;
+    void backtrack(int start , vector<int>&nums , vector<vector<int>> &res , vector<int> &path){
+        res.push_back(path);
+        for (int i = start ; i < nums.size() ; i++){
+            path.push_back(nums[i]);
+            backtrack(i+1 , nums , res , path);
+            path.pop_back();
         }
-        ds.push_back(nums[idx]);
-        gen(idx+1 , ds , nums , ans);
-        ds.pop_back();
-        gen(idx+1 , ds , nums , ans );
     }
+
     vector<vector<int>> subsets(vector<int>& nums) {
-        vector<vector<int>> ans ;
-        vector<int>ds;
-        gen(0 , ds , nums , ans );
-        return ans ;
+        vector<vector<int>> res;
+        vector<int> path;
+        backtrack(0 , nums , res , path );
+        return res ;
     }
 };
