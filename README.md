@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/shrenika2/Leetcode_daily/tree/master/0070-climbing-stairs) |
 | [0264-ugly-number-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0264-ugly-number-ii) |
+| [0326-power-of-three](https://github.com/shrenika2/Leetcode_daily/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shrenika2/Leetcode_daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/shrenika2/Leetcode_daily/tree/master/0509-fibonacci-number) |
@@ -921,6 +922,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/shrenika2/Leetcode_daily/tree/master/0025-reverse-nodes-in-k-group) |
 | [0143-reorder-list](https://github.com/shrenika2/Leetcode_daily/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/shrenika2/Leetcode_daily/tree/master/0206-reverse-linked-list) |
+| [0326-power-of-three](https://github.com/shrenika2/Leetcode_daily/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/shrenika2/Leetcode_daily/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/shrenika2/Leetcode_daily/tree/master/3483-unique-3-digit-even-numbers) |
 ## Number Theory
