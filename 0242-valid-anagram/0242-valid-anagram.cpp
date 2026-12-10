@@ -1,16 +1,14 @@
 class Solution {
 public:
+    unordered_map<char , int> freq(string s){
+        unordered_map<char , int> cnt ;
+        for (auto i : s){
+            cnt[i]++;
+        }
+        return cnt ;
+    }
+    
     bool isAnagram(string s, string t) {
-        if(s.length()!=t.length()) return false ;
-        int cntS[26]={0};
-        int cntT[26]={0};
-        for (char c : s){
-            cntS[c-'a']++;
-        }
-        for(char c : t){
-            cntT[c-'a']++;
-        }
-        return memcmp(cntS , cntT , sizeof(cntS))==0;
-        
+        return freq(s)==freq(t);
     }
 };
