@@ -1,27 +1,21 @@
 class Solution {
 public:
-    vector<vector<int>> ans ;
-    int n ;
-     void solve(vector<int> &temp , vector<int> &candidates , int target , int i){
+    void back(int start , vector<int>&candidates , int target , vector<vector<int>>&res , vector<int> &path){
         if (target == 0){
-            ans.push_back(temp);
-            return ;
+            res.push_back(path);
         }
-        if(i==n || target < 0){
-            return ;
+        for (int i = start ; i < candidates.size() ; i++){
+             if (candidates[i] > target) continue;
+            path.push_back(candidates[i]);
+            back(i , candidates , target - candidates[i] , res , path);
+            path.pop_back();
+            
         }
-       
-            temp.push_back(candidates[i]);
-            solve(temp , candidates , target - candidates[i] , i);
-            temp.pop_back();
-            solve(temp , candidates , target , i+1);
-        
-     }
+    }
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
-        n = candidates.size();
-        vector<int>temp ;
-        solve(temp , candidates , target , 0);
-        return ans ;
-        
+        vector<vector<int>> res ;
+        vector<int> path ;
+        back(0 , candidates , target , res , path );
+        return res;
     }
 };
