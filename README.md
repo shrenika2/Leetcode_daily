@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrenika2/Leetcode_daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shrenika2/Leetcode_daily/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/shrenika2/Leetcode_daily/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/shrenika2/Leetcode_daily/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/shrenika2/Leetcode_daily/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/shrenika2/Leetcode_daily/tree/master/0198-house-robber) |
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shrenika2/Leetcode_daily/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrenika2/Leetcode_daily/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/shrenika2/Leetcode_daily/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/shrenika2/Leetcode_daily/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/shrenika2/Leetcode_daily/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shrenika2/Leetcode_daily/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -493,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/shrenika2/Leetcode_daily/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/shrenika2/Leetcode_daily/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/shrenika2/Leetcode_daily/tree/master/0133-clone-graph) |
+| [0139-word-break](https://github.com/shrenika2/Leetcode_daily/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/shrenika2/Leetcode_daily/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0142-linked-list-cycle-ii) |
@@ -774,6 +777,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/shrenika2/Leetcode_daily/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/shrenika2/Leetcode_daily/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/shrenika2/Leetcode_daily/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/shrenika2/Leetcode_daily/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0140-word-break-ii) |
 | [0242-valid-anagram](https://github.com/shrenika2/Leetcode_daily/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/shrenika2/Leetcode_daily/tree/master/0301-remove-invalid-parentheses) |
@@ -1130,6 +1134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shrenika2/Leetcode_daily/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/shrenika2/Leetcode_daily/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/shrenika2/Leetcode_daily/tree/master/0509-fibonacci-number) |
 ## Design
@@ -1208,5 +1213,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/shrenika2/Leetcode_daily/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0140-word-break-ii) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/shrenika2/Leetcode_daily/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
