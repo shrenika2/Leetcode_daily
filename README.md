@@ -386,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shrenika2/Leetcode_daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/shrenika2/Leetcode_daily/tree/master/0463-island-perimeter) |
+| [0485-max-consecutive-ones](https://github.com/shrenika2/Leetcode_daily/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/shrenika2/Leetcode_daily/tree/master/0525-contiguous-array) |
 | [0542-01-matrix](https://github.com/shrenika2/Leetcode_daily/tree/master/0542-01-matrix) |
