@@ -1,20 +1,13 @@
 class Solution {
 public:
-    int maxProfit(vector<int>& p) {
-        int n = p.size();
-        int s = 0;
-        int e = n - 1;
-        int mn = INT_MAX;
-        int ans = 0;
-        int mx = INT_MIN;
-
-        while(s < n) {
-            mn = min(mn, p[s]);
-            mx = max(mx, p[s] - mn);
-            ans = max(ans, mx);
-            s++;
+    int maxProfit(vector<int>& prices) {
+        int n = prices.size();
+        int curr = prices[0] ;
+        int mx = 0 ;
+        for (int i = 0 ; i < n ; i++){
+            curr = min(prices[i] , curr);
+            mx = max(mx , prices[i]-curr);
         }
-
-        return ans;
+        return mx ;
     }
 };
