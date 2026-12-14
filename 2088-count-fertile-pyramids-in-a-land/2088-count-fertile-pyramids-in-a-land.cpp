@@ -4,6 +4,7 @@ public:
         int m = grid.size(), n = grid[0].size();
         vector<vector<int>> f(m, vector<int>(n));
         int ans = 0;
+
         for (int i = m - 1; i >= 0; --i) {
             for (int j = 0; j < n; ++j) {
                 if (grid[i][j] == 0) {
@@ -12,7 +13,8 @@ public:
                     f[i][j] = 0;
                 } else {
                     f[i][j] =
-                        min({f[i + 1][j - 1], f[i + 1][j], f[i + 1][j + 1]}) +1;
+                        min({f[i + 1][j - 1], f[i + 1][j], f[i + 1][j + 1]}) +
+                        1;
                     ans += f[i][j];
                 }
             }
@@ -25,11 +27,13 @@ public:
                     f[i][j] = 0;
                 } else {
                     f[i][j] =
-                        min({f[i - 1][j - 1], f[i - 1][j], f[i - 1][j + 1]}) +1;
+                        min({f[i - 1][j - 1], f[i - 1][j], f[i - 1][j + 1]}) +
+                        1;
                     ans += f[i][j];
                 }
             }
         }
+
         return ans;
     }
 };
