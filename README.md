@@ -300,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/shrenika2/Leetcode_daily/tree/master/0463-island-perimeter) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/shrenika2/Leetcode_daily/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/shrenika2/Leetcode_daily/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/shrenika2/Leetcode_daily/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/shrenika2/Leetcode_daily/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/shrenika2/Leetcode_daily/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0672-bulb-switcher-ii) |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/shrenika2/Leetcode_daily/tree/master/0310-minimum-height-trees) |
 | [0399-evaluate-division](https://github.com/shrenika2/Leetcode_daily/tree/master/0399-evaluate-division) |
+| [0547-number-of-provinces](https://github.com/shrenika2/Leetcode_daily/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/shrenika2/Leetcode_daily/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/shrenika2/Leetcode_daily/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/shrenika2/Leetcode_daily/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -704,6 +706,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/shrenika2/Leetcode_daily/tree/master/0463-island-perimeter) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/shrenika2/Leetcode_daily/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0542-01-matrix](https://github.com/shrenika2/Leetcode_daily/tree/master/0542-01-matrix) |
+| [0547-number-of-provinces](https://github.com/shrenika2/Leetcode_daily/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/shrenika2/Leetcode_daily/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/shrenika2/Leetcode_daily/tree/master/0684-redundant-connection) |
@@ -740,6 +743,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/shrenika2/Leetcode_daily/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/shrenika2/Leetcode_daily/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/shrenika2/Leetcode_daily/tree/master/0399-evaluate-division) |
+| [0547-number-of-provinces](https://github.com/shrenika2/Leetcode_daily/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/shrenika2/Leetcode_daily/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/shrenika2/Leetcode_daily/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/shrenika2/Leetcode_daily/tree/master/0721-accounts-merge) |
