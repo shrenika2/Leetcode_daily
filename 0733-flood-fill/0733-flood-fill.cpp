@@ -1,31 +1,27 @@
 class Solution {
 public:
-    void dfs(vector<vector<int>>& image, int sr, int sc, int ini, int color) {
+    void dfs(int i , int j ,vector<vector<int>>& image , int ini , int color , vector<vector<int>> &vis  ){
         int n = image.size();
         int m = image[0].size();
+        if (i>=n || j>=m || i<0 || j < 0 || vis[i][j]==1 || image[i][j]!=ini ) return ;
 
-        image[sr][sc] = color;
+        vis[i][j]=1;
+        image[i][j] = color;
+        dfs(i+1 , j , image , ini , color , vis);
+        dfs(i , j+1 , image , ini , color , vis);
+        dfs(i-1 , j , image , ini , color , vis);
+        dfs(i , j-1 , image , ini , color , vis);
 
-        int dr[4] = {-1, 0, 1, 0};
-        int dc[4] = {0, 1, 0, -1};
 
-        for (int k = 0; k < 4; k++) {
-            int nr = sr + dr[k];
-            int nc = sc + dc[k];
 
-            if (nr >= 0 && nr < n && nc >= 0 && nc < m &&
-                image[nr][nc] == ini) {
-                dfs(image, nr, nc, ini, color);
-            }
-        }
     }
-
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
+        int n = image.size();
+        int m = image[0].size();
         int ini = image[sr][sc];
-
-        if (ini == color) return image;
-
-        dfs(image, sr, sc, ini, color);
+        vector<vector<int>> vis(n , vector<int>(m , 0));
+        
+        dfs(sr , sc , image , ini , color , vis);
 
         return image;
     }
