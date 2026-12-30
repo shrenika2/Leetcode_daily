@@ -1240,6 +1240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shrenika2/Leetcode_daily/tree/master/0207-course-schedule) |
+| [0797-all-paths-from-source-to-target](https://github.com/shrenika2/Leetcode_daily/tree/master/0797-all-paths-from-source-to-target) |
 ## Geometry
 |  |
 | ------- |
