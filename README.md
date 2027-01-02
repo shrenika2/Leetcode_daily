@@ -393,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/shrenika2/Leetcode_daily/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/shrenika2/Leetcode_daily/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/shrenika2/Leetcode_daily/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/shrenika2/Leetcode_daily/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/shrenika2/Leetcode_daily/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -856,6 +857,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/shrenika2/Leetcode_daily/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/shrenika2/Leetcode_daily/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/shrenika2/Leetcode_daily/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/shrenika2/Leetcode_daily/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/shrenika2/Leetcode_daily/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/shrenika2/Leetcode_daily/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shrenika2/Leetcode_daily/tree/master/0217-contains-duplicate) |
@@ -1068,6 +1070,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/shrenika2/Leetcode_daily/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/shrenika2/Leetcode_daily/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/shrenika2/Leetcode_daily/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/shrenika2/Leetcode_daily/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/shrenika2/Leetcode_daily/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/shrenika2/Leetcode_daily/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/shrenika2/Leetcode_daily/tree/master/0125-valid-palindrome) |
@@ -1301,6 +1304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/shrenika2/Leetcode_daily/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/shrenika2/Leetcode_daily/tree/master/0075-sort-colors) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/shrenika2/Leetcode_daily/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Tournament Sort
 |  |
@@ -1402,6 +1406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/shrenika2/Leetcode_daily/tree/master/0075-sort-colors) |
 | [1859-sorting-the-sentence](https://github.com/shrenika2/Leetcode_daily/tree/master/1859-sorting-the-sentence) |
 ## Interactive
 |  |
