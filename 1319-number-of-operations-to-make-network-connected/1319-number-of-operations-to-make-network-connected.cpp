@@ -1,53 +1,35 @@
 class Solution {
 public:
+    void dfs(int u, vector<vector<int>>& adj, vector<int>& vis) {
+        vis[u] = 1;
 
-    int find(int i , vector<int> &parent){
-        if(parent[i]==i){
-            return i;
-        }
-        return parent[i]=find(parent[i] , parent);
-    }
-
-    void Union(int x , int y , vector<int> &parent , vector<int> rank){
-        int rx = find(x , parent);
-        int ry = find(y , parent);
-
-        if(rx!=ry){
-            if(rank[rx]>rank[ry]){
-                parent[ry]=rx;
-            }else if(rank[rx]<rank[ry]){
-                parent[rx]=ry;
-            }else{
-                parent[ry]=rx;
-                rank[rx]++;
-        }
-    }
-    }
-    
-    int makeConnected(int n, vector<vector<int>>& connections) {
-        if(connections.size() < n-1){
-            return -1 ;
-        }
-
-        vector<int> parent(n);
-        vector<int> rank(n , 0);
-
-        iota(parent.begin() , parent.end() , 0);
-
-        int comp = n ;
-
-        for (auto &it : connections){
-            int u = it[0];
-            int v = it[1];
-
-            int ru = find(u , parent);
-            int rv = find(v , parent);
-
-            if(ru != rv){
-                Union(u , v , parent , rank);
-                comp--;
+        for (auto v : adj[u]) {
+            if (!vis[v]) {
+                dfs(v, adj, vis);
             }
         }
-        return comp -1 ;
+    }
+
+    int makeConnected(int n, vector<vector<int>>& connections) {
+        if (connections.size() < n - 1) return -1;
+
+        vector<vector<int>> adj(n);
+
+        for (auto x : connections) {
+            adj[x[0]].push_back(x[1]);
+            adj[x[1]].push_back(x[0]);
+        }
+
+        vector<int> vis(n, 0);
+        int cnt = 0;
+
+        for (int i = 0; i < n; i++) {
+            if (!vis[i]) {
+                cnt++;
+                dfs(i, adj, vis);
+            }
+        }
+
+        return cnt - 1;
     }
 };
